@@ -9,7 +9,7 @@
    2. Activate with `source ./bin/activate`
 2. Install the bridge with `pip install --upgrade mautrix-hangouts`
 3. Copy `example-config.yaml` to `config.yaml`.
-4. Update the config to your liking. You'll at least need to change the homeserver settings.
+4. Update the config to your liking. You'll at least need to change the homeserver settings. You also need to add your homeserver in the permissions section and the auth server.
 5. Generate the appservice registration with `python -m mautrix_hangouts -g`.
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
