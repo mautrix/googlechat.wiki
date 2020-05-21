@@ -1,5 +1,5 @@
 ## Requirements
-* Python 3.6 or higher with `pip` and `virtualenv`
+* Python 3.6 or higher with `pip` and `virtualenv` (Python 3.7 or higher is recommended)
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 
 ## Production setup
@@ -8,6 +8,7 @@
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
 2. Install the bridge with `pip install --upgrade mautrix-hangouts`
+   * If you want the master branch instead of a release, use `pip install --upgrade https://github.com/tulir/mautrix-hangouts/tarball/master#egg=mautrix-hangouts`.
 3. Copy `example-config.yaml` to `config.yaml`.
 4. Update the config to your liking. You'll at least need to change the homeserver settings. You also need to add your homeserver in the permissions section and the auth server.
 5. Generate the appservice registration with `python -m mautrix_hangouts -g`.
