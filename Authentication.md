@@ -16,5 +16,6 @@ Also, until [matrix-org/synapse#2954](https://github.com/matrix-org/synapse/issu
 
 As with the Hangouts account login, you must do this in a private chat with the bridge bot.
 
-1. Log in with `login-matrix <access token>`
+1. Log in on the homeserver to get an access token, for example with the command `curl -XPOST -d '{"type":"m.login.password","user":"example","password":"wordpass","initial_device_display_name":"mautrix-hangouts"}' "https://example.com/_matrix/client/r0/login"`
+1. Send `login-matrix <access token>` to the bridge bot
 2. After logging in, the default Matrix puppet of your Hangouts account should leave rooms and your account should join all rooms the puppet was in automatically.
