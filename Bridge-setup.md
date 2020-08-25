@@ -1,5 +1,5 @@
 ## Requirements
-* Python 3.6 or higher with `pip` and `virtualenv` (Python 3.7 or higher is recommended)
+* Python 3.7 or higher with `pip` and `virtualenv`
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 
 ## Production setup
