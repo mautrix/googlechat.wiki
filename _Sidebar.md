@@ -1,10 +1,3 @@
-## mautrix-hangouts wiki
-* [Home](https://github.com/tulir/mautrix-hangouts/wiki)
+# Wiki deprecated
 
-### Setup
-* [Bridge setup](https://github.com/tulir/mautrix-hangouts/wiki/Bridge-setup)
-* [Bridge setup with Docker](https://github.com/tulir/mautrix-hangouts/wiki/Bridge-setup-with-Docker)
-* [End-to-bridge encryption](https://github.com/tulir/mautrix-telegram/wiki/End‐to‐bridge-encryption) (in Telegram bridge wiki)
-
-### Usage
-* [Authentication](https://github.com/tulir/mautrix-hangouts/wiki/Authentication)
+mautrix-hangouts docs are now on [docs.mau.fi](https://docs.mau.fi/bridges/python/hangouts/index.html)
